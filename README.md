@@ -2,6 +2,11 @@
 
 Bir teknik servis uzmanı gibi çalışan; **Servisleri**, **Kayıt Defterini (Registry)**, **Sürücüleri (Drivers)**, **Hata Kodlarını / Olay Günlüklerini**, **Windows Klasörünü** ve **Kurulu Programları** adım adım kullanıcı izni ve yönetici yetkisiyle inceleyip onaran taşınabilir masaüstü yapay zekâ ajanı.
 
+<img src="screenshots/01.jpg" alt="" width="200">
+<img src="screenshots/02.jpg" alt="" width="200">
+<img src="screenshots/03.jpg" alt="" width="200">
+<img src="screenshots/04.jpg" alt="" width="200">
+
 ## Öne Çıkan Özellikler
 - **Sıfır Ek Bağımlılık**: Yalnızca Python standart kütüphanesi (`tkinter`, `http.client`, `ctypes`, `subprocess`) kullanır.
 - **Gemini + Groq Çift Sağlayıcı & Ayrı Model Seçici**: Sağlayıcı seçildiğinde canlı model listesi ayrı pencerede açılır; hata/kota durumunda tek tıkla diğer sağlayıcıya geçilebilir.
