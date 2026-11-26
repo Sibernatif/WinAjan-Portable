@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.spec
+.env
+win_ajan_keys.json
+win_ajan_log.txt
+backups/
+.venv/
